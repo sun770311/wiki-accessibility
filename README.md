@@ -1,8 +1,11 @@
 # Evaluating the Accessibility of Simplified Wikipedia Articles
 
 **Author:** Yueran (Hannah) Sun | yuerans@uw.edu
-**Course:** DATA 512: Human-Centered Data Science  
+
+**Course:** DATA 512: Human-Centered Data Science 
+
 **Institution:** University of Washington  
+
 **Date:** December 4, 2026
 
 ## Abstract
