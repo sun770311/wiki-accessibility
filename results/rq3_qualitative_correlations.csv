@@ -1,0 +1,7 @@
+readability_variable,coverage_variable,readability_measure,coverage_measure,n_pairs,spearman_rho,p_value
+fre_improvement,preserved_rate,FRE improvement,Full preservation rate,12,-0.2709011507211816,0.39440270047267
+fre_improvement,omitted_rate,FRE improvement,Omission rate,12,0.05469282651933519,0.8659397512239676
+fre_improvement,core_information_coverage_rate,FRE improvement,Core information coverage rate,12,-0.33418109198911894,0.28839081365232244
+fkgl_reduction,preserved_rate,FKGL reduction,Full preservation rate,12,-0.18782479783335257,0.5588380459043609
+fkgl_reduction,omitted_rate,FKGL reduction,Omission rate,12,-0.10209327616942568,0.7522138864867105
+fkgl_reduction,core_information_coverage_rate,FKGL reduction,Core information coverage rate,12,-0.18888496503732813,0.5565800447477028

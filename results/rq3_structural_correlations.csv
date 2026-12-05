@@ -1,0 +1,9 @@
+readability_variable,coverage_variable,readability_measure,coverage_measure,n_pairs,spearman_rho,p_value,p_adjusted
+fre_improvement,word_count_ratio,FRE improvement,Word count ratio,50,-0.35241296518607446,0.012072864332498339,0.0892320343029034
+fre_improvement,paragraph_count_ratio,FRE improvement,Paragraph count ratio,50,-0.3172582868677595,0.024770788480181608,0.12385394240090804
+fre_improvement,section_count_ratio,FRE improvement,Section count ratio,48,-0.06046218492176221,0.6831076062247942,1.0
+fre_improvement,top_level_section_count_ratio,FRE improvement,Top-level section count ratio,48,-0.018737413590688628,0.8994107938079847,1.0
+fkgl_reduction,word_count_ratio,FKGL reduction,Word count ratio,50,-0.35606242496998797,0.011154004287862925,0.0892320343029034
+fkgl_reduction,paragraph_count_ratio,FKGL reduction,Paragraph count ratio,50,-0.3285460533195268,0.019833197646993917,0.11899918588196351
+fkgl_reduction,section_count_ratio,FKGL reduction,Section count ratio,48,-0.07056776257157517,0.6336361120043184,1.0
+fkgl_reduction,top_level_section_count_ratio,FKGL reduction,Top-level section count ratio,48,-0.054212821638913146,0.7143903483442833,1.0

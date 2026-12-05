@@ -1,0 +1,4 @@
+structural_variable,coverage_variable,structural_measure,coverage_measure,n_pairs,spearman_rho,p_value
+word_count_ratio,preserved_rate,Word count ratio,Full preservation rate,12,0.328693396208367,0.29686974000395466
+word_count_ratio,omitted_rate,Word count ratio,Omission rate,12,0.014584753738489383,0.9641180103865489
+word_count_ratio,core_information_coverage_rate,Word count ratio,Core information coverage rate,12,0.21431178725389152,0.5035840692554614

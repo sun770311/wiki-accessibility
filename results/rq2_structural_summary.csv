@@ -1,0 +1,9 @@
+metric,edition,n,mean,median,std,q1,q3,min,max
+Word count,English,50,3157.92,2408.5,2570.4383239328768,1185.0,4458.75,102,9833
+Word count,Simple English,50,410.56,206.0,558.5436660985205,149.0,419.75,101,3313
+Paragraph count,English,50,43.2,32.5,34.8542153337385,14.5,64.25,3,135
+Paragraph count,Simple English,50,7.38,4.0,8.38095508657965,3.0,7.0,1,45
+Total section count,English,50,16.46,12.5,13.329742713808338,6.0,22.0,0,59
+Total section count,Simple English,50,2.3,1.0,3.430059201012277,0.0,2.75,0,12
+Top-level section count,English,50,5.46,5.0,3.078629432665365,3.0,8.0,0,14
+Top-level section count,Simple English,50,1.36,1.0,1.8709377764279886,0.0,2.0,0,8

@@ -1,0 +1,124 @@
+wikidata_id,assigned_stratum,sampling_rank,simple_title,english_title,simple_word_count,english_word_count,eligible,exclusion_reasons
+Q134205,health,1,Toothbrush,Toothbrush,298,2262,True,
+Q648982,health,2,Argyria,Argyria,43,939,False,simple_below_minimum_word_count
+Q1518637,health,3,VIPoma,VIPoma,82,469,False,simple_below_minimum_word_count
+Q96375389,health,4,Condemned property,Condemned property,316,236,True,
+Q104336949,health,5,UK Health Security Agency,UK Health Security Agency,85,1128,False,simple_below_minimum_word_count
+Q15613662,health,6,Krip Hop,Krip Hop,97,948,False,simple_below_minimum_word_count
+Q266210,health,7,Tetraethyllead,Tetraethyllead,80,4789,False,simple_below_minimum_word_count
+Q2025,health,8,Carbon monoxide,Carbon monoxide,401,4315,True,
+Q123857449,health,9,Alliance to Feed the Earth in Disasters,Alliance to Feed the Earth in Disasters,155,102,True,
+Q22908,health,10,Retirement home,Retirement home,207,1272,True,
+Q175969,health,11,Aubrey de Grey,Aubrey de Grey,85,2074,False,simple_below_minimum_word_count
+Q592602,health,12,Cardiac Perfusionist,Perfusionist,283,1522,True,
+Q113324438,health,13,Chuj (bathhouse),Chuj (bathhouse),116,89,False,english_below_minimum_word_count
+Q2266778,health,14,Eustress,Eustress,64,1489,False,simple_below_minimum_word_count
+Q1216998,health,15,Neoplasm,Neoplasm,120,3365,True,
+Q4633415,health,16,Xenohormone,Xenohormone,137,2063,True,
+Q216997,health,17,Menstrual cup,Menstrual cup,66,8961,False,simple_below_minimum_word_count
+Q949149,health,18,Sanitation,Sanitation,153,4618,True,
+Q133076,health,19,Hernia,Hernia,260,2945,True,
+Q188251,health,20,Gluten,Gluten,135,3391,True,
+Q1142806,health,21,Developmental disability,Developmental disability,839,4466,True,
+Q1427967,health,22,Manual therapy,Manual therapy,15,1315,False,simple_below_minimum_word_count
+Q13422881,health,23,Razor,Razor,567,2049,True,
+Q403605,health,24,Resilience,Robustness,802,514,True,
+Q38479,health,25,Dog grooming,Dog grooming,50,1807,False,simple_below_minimum_word_count
+Q369570,health,26,Shaving,Shaving,94,2918,False,simple_below_minimum_word_count
+Q246710,health,27,Awake,Wakefulness,122,1584,True,
+Q334911,health,28,Health insurance,Health insurance,53,6658,False,simple_below_minimum_word_count
+Q999981,health,29,Personal grooming,Personal grooming,199,759,True,
+Q34228,health,30,Sign language,Sign language,1709,6542,True,
+Q181802,health,31,Prosthesis,Prosthesis,426,9833,True,
+Q205835,health,32,Snoring,Snoring,75,4631,False,simple_below_minimum_word_count
+Q1192251,health,33,Ableism,Ableism,832,2647,True,
+Q7711722,health,34,The 10% Solution for a Healthy Life,The 10% Solution for a Healthy Life,47,390,False,simple_below_minimum_word_count
+Q862872,health,35,Fatal insomnia,Fatal insomnia,125,1542,True,
+Q180644,health,36,Light pollution,Light pollution,426,8444,True,
+Q2911325,health,37,Individualized Education Program,Individualized Education Program,214,2521,True,
+Q188419,health,38,Life expectancy,Life expectancy,323,5565,True,
+Q5281174,health,39,Disability Discrimination Act 1995,Disability Discrimination Act 1995,66,846,False,simple_below_minimum_word_count
+Q3299024,health,40,Toxicity,Acute toxicity,234,341,True,
+Q83345,health,41,Circumcision,Circumcision,1859,8231,True,
+Q3180802,science,1,Icy moon,Icy moon,42,258,False,simple_below_minimum_word_count
+Q6592,science,2,Trans-Neptunian object,Trans-Neptunian object,40,2724,False,simple_below_minimum_word_count
+Q890809,science,3,Optical depth,Optical depth,80,532,False,simple_below_minimum_word_count
+Q7939632,science,4,Voiced velar lateral affricate,Voiced velar lateral affricate,18,52,False,simple_below_minimum_word_count; english_below_minimum_word_count
+Q1268345,science,5,Dvorak technique,Dvorak technique,81,1802,False,simple_below_minimum_word_count
+Q714352,science,6,Purple Mountain Observatory,Purple Mountain Observatory,53,508,False,simple_below_minimum_word_count
+Q913584,science,7,Genetic genealogy,Genetic genealogy,58,2540,False,simple_below_minimum_word_count
+Q18488,science,8,Stephano (moon),Stephano (moon),44,478,False,simple_below_minimum_word_count
+Q1579556,science,9,Transonic,Transonic,80,1209,False,simple_below_minimum_word_count
+Q278139,science,10,Planetshine,Planetshine,28,1176,False,simple_below_minimum_word_count
+Q200297,science,11,Thermal power plant,Thermal power station,80,5855,False,simple_below_minimum_word_count
+Q16741,science,12,Hyakutake,Comet Hyakutake,48,2104,False,simple_below_minimum_word_count
+Q2153925,science,13,Toroidal inductors and transformers,Toroidal inductors and transformers,64,1547,False,simple_below_minimum_word_count
+Q205663,science,14,Process (computing),Process (computing),166,1263,True,
+Q7486706,science,15,NGC 6027,NGC 6027,42,185,False,simple_below_minimum_word_count
+Q555846,science,16,Hipparcos,Hipparcos,53,3776,False,simple_below_minimum_word_count
+Q21564971,science,17,Roko's basilisk,Roko's basilisk,42,1583,False,simple_below_minimum_word_count
+Q1190478,science,18,Cromwell current,Cromwell Current,65,611,False,simple_below_minimum_word_count
+Q1159201,science,19,Gas-filled tube,Gas-filled tube,91,1681,False,simple_below_minimum_word_count
+Q2309668,science,20,Cybele asteroid,Cybele asteroids,39,281,False,simple_below_minimum_word_count
+Q15714,science,21,Thuban,Thuban,123,786,True,
+Q852799,science,22,Rain and snow mixed,Rain and snow mixed,47,510,False,simple_below_minimum_word_count
+Q116946460,science,23,Tsuchinshan–ATLAS,Comet Tsuchinshan–ATLAS,66,1740,False,simple_below_minimum_word_count
+Q104831,science,24,Luminous intensity,Luminous intensity,53,664,False,simple_below_minimum_word_count
+Q28043612,science,25,Planetary symbol,Planetary symbols,27,2132,False,simple_below_minimum_word_count
+Q185688,science,26,Lunar calendar,Lunar calendar,189,1040,True,
+Q179168,science,27,Structuralism,Structuralism,61,2785,False,simple_below_minimum_word_count
+Q10441,science,28,Phoenix (constellation),Phoenix (constellation),59,2082,False,simple_below_minimum_word_count
+Q182053,science,29,Philosopher's Stone,Philosopher's stone,72,2173,False,simple_below_minimum_word_count
+Q948922,science,30,One-line diagram,Single-line diagram,48,548,False,simple_below_minimum_word_count
+Q8913,science,31,Fornax,Fornax,29,1995,False,simple_below_minimum_word_count
+Q2994708,science,32,Voiced retroflex implosive,Voiced retroflex implosive,17,73,False,simple_below_minimum_word_count; english_below_minimum_word_count
+Q11631,science,33,Astronaut,Astronaut,246,4437,True,
+Q1037041,science,34,NGC 505,NGC 505,21,30,False,simple_below_minimum_word_count; english_below_minimum_word_count
+Q18645653,science,35,Mars Oxygen ISRU Experiment,Mars Oxygen ISRU Experiment,86,1256,False,simple_below_minimum_word_count
+Q249986,science,36,NGC 77,NGC 77,18,49,False,simple_below_minimum_word_count; english_below_minimum_word_count
+Q190991,science,37,Polar night,Polar night,49,2042,False,simple_below_minimum_word_count
+Q176088,science,38,Membrane,Membrane,218,2294,True,
+Q604,science,39,Makemake (dwarf planet),Makemake,204,4996,True,
+Q579530,science,40,NGC 1291,NGC 1291,18,240,False,simple_below_minimum_word_count
+Q621054,science,41,Spinneret,Spinneret,28,338,False,simple_below_minimum_word_count
+Q17958,science,42,Iapetus (moon),Iapetus (moon),142,2905,True,
+Q166564,science,43,Sunset,Sunset,26,1159,False,simple_below_minimum_word_count
+Q254101,science,44,Egyptian calendar,Ancient Egyptian calendar,182,3091,True,
+Q128709,science,45,Viscosity,Viscosity,162,6658,True,
+Q229354,science,46,Curie (unit),Curie (unit),87,581,False,simple_below_minimum_word_count
+Q1038433,science,47,NGC 707,NGC 707,21,32,False,simple_below_minimum_word_count; english_below_minimum_word_count
+Q15655,science,48,Cupid (moon),Cupid (moon),148,299,True,
+Q2454525,science,49,Sceptrum Brandenburgicum,Sceptrum Brandenburgicum,83,120,False,simple_below_minimum_word_count
+Q1113989,science,50,NGC 4754,NGC 4754,22,73,False,simple_below_minimum_word_count; english_below_minimum_word_count
+Q55594494,science,51,Pandia (moon),Pandia (moon),36,360,False,simple_below_minimum_word_count
+Q599967,science,52,Autopoiesis,Autopoiesis,152,1911,True,
+Q910022,science,53,Planetary differentiation,Planetary differentiation,83,1389,False,simple_below_minimum_word_count
+Q3239681,science,54,Scientific theory,Scientific theory,434,4811,True,
+Q30593414,science,55,Voiced retroflex lateral fricative,Voiced retroflex lateral fricative,18,67,False,simple_below_minimum_word_count; english_below_minimum_word_count
+Q1253146,science,56,NGC 708,NGC 708,21,252,False,simple_below_minimum_word_count
+Q58959,science,57,Aquamarine,Aquamarine (gem),37,1257,False,simple_below_minimum_word_count
+Q210997,science,58,Keck Observatory,W. M. Keck Observatory,139,748,True,
+Q489499,science,59,Animal hoarding,Animal hoarding,27,5085,False,simple_below_minimum_word_count
+Q170475,science,60,Oscillation,Oscillation,34,1930,False,simple_below_minimum_word_count
+Q483666,science,61,Spectroscopy,Spectroscopy,458,2296,True,
+Q3247146,science,62,Pluviometry,Earth rainfall climatology,44,3373,False,simple_below_minimum_word_count
+Q160857,science,63,Horsepower,Horsepower,101,3934,True,
+Q10481,science,64,Antlia,Antlia,116,1804,True,
+Q333094,science,65,Inverse-square law,Inverse-square law,46,2564,False,simple_below_minimum_word_count
+Q213994,science,66,S/2003 J 9,S/2003 J 9,109,148,True,
+Q222067,science,67,Safety data sheet,Safety data sheet,31,1346,False,simple_below_minimum_word_count
+Q658065,science,68,Rydberg constant,Rydberg constant,205,737,True,
+Q39552,science,69,Pressure,Pressure,304,4000,True,
+Q18218,science,70,S/2004 S 7,Saturn LXVII,86,147,False,simple_below_minimum_word_count
+Q28822662,science,71,TRAPPIST-1h,TRAPPIST-1h,101,579,True,
+Q2738925,science,72,Metrication,Metrication,51,7350,False,simple_below_minimum_word_count
+Q1184621,science,73,WASP-19b,WASP-19b,60,489,False,simple_below_minimum_word_count
+Q25377588,science,74,Stellar classification,Stellar classification,753,6399,True,
+Q214078,science,75,Scientific revolution,Scientific Revolution,194,8328,True,
+Q126885,science,76,(612243) 2001 QR322,(612243) 2001 QR322,71,452,False,simple_below_minimum_word_count
+Q1197987,science,77,Lysenkoism,Lysenkoism,3313,3293,True,
+Q327400,science,78,Electronic waste,Electronic waste,157,8851,True,
+Q83169,science,79,Hydrosphere,Hydrosphere,92,1280,False,simple_below_minimum_word_count
+Q190536,science,80,Dia (moon),Dia (moon),98,193,False,simple_below_minimum_word_count
+Q138499213,science,81,CDG-2,CDG-2,63,314,False,simple_below_minimum_word_count
+Q10580,science,82,Libra (constellation),Libra (constellation),1070,1159,True,

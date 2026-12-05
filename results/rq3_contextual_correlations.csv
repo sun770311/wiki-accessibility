@@ -1,0 +1,5 @@
+readability_variable,coverage_variable,readability_measure,coverage_measure,n_pairs,spearman_rho,p_value
+fre_improvement,explanation_omission_rate,FRE improvement,Explanation omission rate,10,0.16162704595880897,0.6555331032057026
+fre_improvement,contextual_detail_omission_rate,FRE improvement,Contextual detail omission rate,11,0.2991830368027063,0.37145172822328665
+fkgl_reduction,explanation_omission_rate,FKGL reduction,Explanation omission rate,10,-0.058185736545171236,0.873148747673779
+fkgl_reduction,contextual_detail_omission_rate,FKGL reduction,Contextual detail omission rate,11,0.16829045820152227,0.620858690643392

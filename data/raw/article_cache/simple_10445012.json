@@ -1,0 +1,11 @@
+{
+  "edition": "simple",
+  "wikidata_id": "Q333094",
+  "page_id": 465407,
+  "title": "Inverse-square law",
+  "revision_id": 10445012,
+  "source_url": "https://simple.wikipedia.org/wiki/Inverse-square_law",
+  "revision_url": "https://simple.wikipedia.org/w/index.php?oldid=10445012",
+  "retrieved_at": "2026-12-04T20:41:11.678422+00:00",
+  "html": "<div class=\"mw-content-ltr mw-parser-output\" lang=\"en\" dir=\"ltr\"><p>In <a href=\"/wiki/Physics\" title=\"Physics\">physics</a>, an <b>inverse-square law</b> is a <a href=\"/wiki/Physical_law\" title=\"Physical law\">physical law</a> that states that the farther away an object is from an effect, or a <a href=\"/wiki/Physical_quantity\" title=\"Physical quantity\">physical quantity</a> causing an effect, the less change can be observed in the object.\n</p><p>The following are examples of when this law applies:\n</p>\n<ul><li><a href=\"/wiki/Gravitation\" class=\"mw-redirect\" title=\"Gravitation\">Gravitation</a></li>\n<li><a href=\"/wiki/Electrostatics\" title=\"Electrostatics\">Electrostatics</a></li>\n<li><a href=\"/wiki/Light\" title=\"Light\">Light</a> and other <a href=\"/wiki/Electromagnetic_radiation\" title=\"Electromagnetic radiation\">electromagnetic radiation</a></li>\n<li><a href=\"/wiki/Acoustics\" title=\"Acoustics\">Acoustics</a></li></ul>\n<!-- \nNewPP limit report\nParsed by mw‐api‐ext.eqiad.main‐7c4d65bd64‐vv5zq\nCached time: 20261118175140\nCache expiry: 2592000\nReduced expiry: false\nComplications: []\nCPU time usage: 0.004 seconds\nReal time usage: 0.006 seconds\nPreprocessor visited node count: 1/1000000\nRevision size: 440/2097152 bytes\nPost‐expand include size: 0/2097152 bytes\nTemplate argument size: 0/2097152 bytes\nHighest expansion depth: 1/100\nExpensive parser function count: 0/500\nUnstrip recursion depth: 0/20\nUnstrip post‐expand size: 0/5000000 bytes\nNumber of Wikibase entities loaded: 0/500\n-->\n<!--\nTransclusion expansion time report (%,ms,calls,template)\n100.00%    0.000      1 -total\n-->\n\n<!-- Render ID b526ec99-e378-11f1-b1f6-09d2adfe1dd5 -->\n\n<!-- Saved in parser cache with key simplewiki:pcache:465407:|#|:idhash:canonical and timestamp 20261118175140 and revision id 10445012. Rendering was triggered because: api-parse\n -->\n</div>"
+}

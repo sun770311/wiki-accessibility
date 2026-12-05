@@ -1,0 +1,155 @@
+simple_page_id,simple_title,eligible_strata,source_categories,min_category_depth,overlapping_strata,assigned_stratum,exclusion_stage,exclusion_reason,simple_url,wikidata_id,simple_lastrevid,english_title
+108748,Deduction,['science'],['Category:Science'],0,False,science,simple_metadata,disambiguation,,,,
+231254,Scientific classification,['science'],['Category:Scientific classification'],1,False,science,simple_metadata,redirect,,,,
+709688,History of genetics,['science'],['Category:History of science'],1,False,science,simple_metadata,redirect,,,,
+709689,History of evolution,['science'],['Category:History of science'],1,False,science,simple_metadata,redirect,,,,
+805349,524522 Zoozve,['science'],['Category:Science stubs'],1,False,science,simple_metadata,missing_wikidata_id,,,,
+1192136,Scientific illustration,['science'],['Category:Scientific terminology'],1,False,science,simple_metadata,redirect,,,,
+1292680,AT 2025abao,['science'],['Category:Science stubs'],1,False,science,simple_metadata,missing_wikidata_id,,,,
+3221,Laboratory techniques,['science'],['Category:Science'],0,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Laboratory_techniques,Q3247516,9699158.0,
+8580,Swim,['health'],['Category:Healthy lifestyle'],1,False,health,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Swim,Q115264606,8339086.0,
+76152,Extrusion,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Extrusion,Q99904327,5263908.0,
+258146,Wet cell,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Wet_cell,Q11563836,10432903.0,
+259883,Length of day,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Length_of_day,Q1388667,10391271.0,
+267550,Teratogen,['health'],['Category:Health problems'],1,False,health,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Teratogen,Q3064201,11057828.0,
+280235,Earthquake protector,['science'],['Category:Research'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Earthquake_protector,Q11113820,10975008.0,
+297577,Lamp (electrical component),['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Lamp_(electrical_component),Q1318740,4580701.0,
+300670,Non-periodic comet,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Non-periodic_comet,Q1060455,8700216.0,
+300891,Spa,['health'],['Category:Care'],1,False,health,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Spa,Q136489051,11076304.0,
+369575,Cape Canaveral Space Force Base,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Cape_Canaveral_Space_Force_Base,Q126164534,10460079.0,
+382781,Mind control,['science'],['Category:Pseudoscience'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Mind_control,Q16944821,10900365.0,
+384437,Necrotising arachnidism,['health'],['Category:Health problems'],1,False,health,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Necrotising_arachnidism,Q12859169,10931894.0,
+431424,Bolometric magnitude,['science'],"['Category:Measurement', 'Category:Science stubs']",1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Bolometric_magnitude,Q891539,8468044.0,
+531231,Exposure (toxicology),['health'],['Category:Toxicology'],1,False,health,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Exposure_(toxicology),Q25536342,10965165.0,
+531805,Brain injury,['health'],['Category:Disability'],1,False,health,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Brain_injury,Q3280669,9267036.0,
+572398,Source region,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Source_region,Q97225691,7959391.0,
+603109,Queue (unit),['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Queue_(unit),Q1424298,8834693.0,
+665119,Nodal plane,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Nodal_plane,Q65280769,10912367.0,
+666268,Alpha Crucis,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Alpha_Crucis,Q13102,8603518.0,
+676983,X Carinae,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/X_Carinae,Q18210734,7584962.0,
+679649,Magnetic permeability,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Magnetic_permeability,Q65280352,9654579.0,
+735098,Hen's egg test on chorioallantoic membrane,['health'],['Category:Toxicology'],1,False,health,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Hen%27s_egg_test_on_chorioallantoic_membrane,Q1563549,10583895.0,
+746953,Hyperossification,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Hyperossification,Q97327722,10965167.0,
+750093,Broadly Applicable Tracking System,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Broadly_Applicable_Tracking_System,Q97220484,10940307.0,
+754455,Gasoline additives,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Gasoline_additives,Q97221064,7163286.0,
+778851,Herschelian telescope,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Herschelian_telescope,Q24867335,9191184.0,
+786729,Grana,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Grana,Q3115438,7097109.0,
+791423,NGC 715,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_715,Q1038502,7119043.0,
+791565,NGC 722,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_722,Q1038567,7119870.0,
+791884,NGC 723,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_723,Q1038575,7121215.0,
+791889,NGC 726,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_726,Q1038593,7121235.0,
+791892,NGC 727,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_727,Q1038603,7121247.0,
+792139,NGC 738,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_738,Q1038687,7122858.0,
+792669,NGC 742,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_742,Q1038731,7126033.0,
+838011,Embodiment theory,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Embodiment_theory,Q107667518,8070970.0,
+891641,V366 Andromedae,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/V366_Andromedae,Q66497401,8986566.0,
+902340,HAT-p-40,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/HAT-p-40,Q7486316,10596996.0,
+973968,HD 210271,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/HD_210271,Q10849376,8695460.0,
+976979,HD 149711,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/HD_149711,Q10848213,9191181.0,
+976981,HD 164491,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/HD_164491,Q83959362,9191182.0,
+976982,HD 164492,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/HD_164492,Q66491429,9690534.0,
+989057,List of female scientists from Africa,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/List_of_female_scientists_from_Africa,Q116457446,10569783.0,
+989070,List of women scientists from Oceania,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/List_of_women_scientists_from_Oceania,Q116457448,8641009.0,
+992390,Medical exemption,['health'],['Category:Disability'],1,False,health,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Medical_exemption,Q116784112,8749443.0,
+993408,Minimum unit pricing,['health'],['Category:Public health'],1,False,health,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Minimum_unit_pricing,Q116858989,10939977.0,
+1011385,HV 986,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/HV_986,Q86209097,10339385.0,
+1021868,HD 168352,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/HD_168352,Q85820791,8889118.0,
+1027413,Public Health Act 1848,['health'],['Category:Public health'],1,False,health,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Public_Health_Act_1848,Q100162989,10568874.0,
+1041560,Climate change and marine ecosystems,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Climate_change_and_marine_ecosystems,Q121886774,10360767.0,
+1090206,Yedlinite,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Yedlinite,Q4022644,10294745.0,
+1107471,HD 152424,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/HD_152424,Q66530849,10210188.0,
+1111624,Bog oak,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Bog_oak,Q28321038,10042393.0,
+1135652,Kepler-441b,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Kepler-441b,Q18816729,9838203.0,
+1136930,NGC 728,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_728,Q748299,9782298.0,
+1137080,NGC 737,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_737,Q1038675,9783769.0,
+1137111,NGC 745,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_745,Q1038747,9784140.0,
+1137113,NGC 746,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_746,Q1038768,9784150.0,
+1137122,NGC 748,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_748,Q1038790,9784200.0,
+1137126,NGC 749,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_749,Q1038801,9784215.0,
+1137134,NGC 754,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/NGC_754,Q1038842,9784249.0,
+1155533,M51-ULS-1b,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/M51-ULS-1b,Q99638940,10901313.0,
+1193445,Planetary degassing,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Planetary_degassing,Q134890672,10938136.0,
+1195269,Open circuit,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Open_circuit,Q2974109,10812669.0,
+1195934,UCAC4 328-061594 b,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/UCAC4_328-061594_b,Q126539864,10853334.0,
+1203217,Layers of the ocean,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Layers_of_the_ocean,Q135448706,10708355.0,
+1206619,List of transport accidents related to China,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/List_of_transport_accidents_related_to_China,Q110106175,11071534.0,
+1211709,Kovalevskaya top,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Kovalevskaya_top,Q56298201,10531767.0,
+1252680,Philosophy of Meitei script,['science'],['Category:Philosophy of science'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Philosophy_of_Meitei_script,Q138029104,10976437.0,
+1260221,Common and rare elements on Earth,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Common_and_rare_elements_on_Earth,Q139265663,10797273.0,
+1267583,Voiceless velopharyngeal fricative,['science'],['Category:Science stubs'],1,False,science,interlanguage_matching,missing_english_langlink,https://simple.wikipedia.org/wiki/Voiceless_velopharyngeal_fricative,Q121956976,10854401.0,
+3635,Blindness,['health'],['Category:Disability'],1,False,health,english_metadata,redirect,https://simple.wikipedia.org/wiki/Blindness,Q10874,11037348.0,Blindness
+6359,Hard science,['science'],"['Category:Science', 'Category:Science stubs']",0,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Hard_science,Q2522419,9781702.0,Hard science
+10318,Malleability,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Malleability,Q2276012,10991747.0,Malleability
+12572,Electrical conductivity,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Electrical_conductivity,Q4593291,10515642.0,Electrical conductivity
+31713,Ground zero,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Ground_zero,Q685332,9415403.0,Ground zero
+37232,Postulate,['science'],['Category:Science'],0,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Postulate,Q1396667,10481060.0,Postulate
+39521,Aphelion,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Aphelion,Q1699691,9733843.0,Aphelion
+45690,Monochrome,['science'],['Category:Science stubs'],1,False,science,english_metadata,disambiguation,https://simple.wikipedia.org/wiki/Monochrome,Q6453656,8354214.0,Monochrome (disambiguation)
+46184,Botanist,['science'],['Category:Science occupations'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Botanist,Q2374149,10846042.0,Botanist
+63241,Physical law,['science'],"['Category:Science', 'Category:Science stubs']",0,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Physical_law,Q214070,8768324.0,Physical law
+64149,Planetary ring,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Planetary_ring,Q179792,10572358.0,Planetary ring
+78657,Soft water,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Soft_water,Q10856440,10186339.0,Soft water
+99470,Near-Earth asteroid,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Near-Earth_asteroid,Q217526,8234181.0,Near-Earth asteroid
+129019,Chemoautotroph,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Chemoautotroph,Q2071526,8915608.0,Chemoautotroph
+148487,Prescott Observatory,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Prescott_Observatory,Q1861728,4608439.0,Prescott Observatory
+160594,Earth-crosser asteroid,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Earth-crosser_asteroid,Q13441401,9986846.0,Earth-crossing asteroid
+169292,Test bay,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Test_bay,Q2115493,7844083.0,Test bay
+193355,15385 Dallolmo,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/15385_Dallolmo,Q2478868,8406202.0,15385 Dallolmo
+202920,Process,['science'],['Category:Science'],0,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Process,Q3249551,10386894.0,Process (science)
+207218,Axis of rotation,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Axis_of_rotation,Q516175,9959108.0,Axis of rotation
+214260,Interferometer,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Interferometer,Q912018,10386764.0,Interferometer
+232357,Haber process,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Haber_process,Q213669,10231371.0,Haber process
+244712,Anoxia,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Anoxia,Q568321,8229657.0,Anoxemia
+258191,Neutralization,['science'],['Category:Science stubs'],1,False,science,english_metadata,disambiguation,https://simple.wikipedia.org/wiki/Neutralization,Q234733,10244368.0,Neutralization
+258429,165659 Michaelhicks,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/165659_Michaelhicks,Q2085223,6516644.0,165659 Michaelhicks
+258433,212929 Satovski,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/212929_Satovski,Q3305758,10867829.0,212929 Satovski
+258434,189930 Jeanneherbert,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/189930_Jeanneherbert,Q2085262,10921158.0,189930 Jeanneherbert
+259128,Glaciation,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Glaciation,Q891130,8765655.0,Glaciation
+266316,Healthy lifestyle,['health'],['Category:Healthy lifestyle'],1,False,health,english_metadata,redirect,https://simple.wikipedia.org/wiki/Healthy_lifestyle,Q25376874,11043618.0,Healthy lifestyle
+268078,Electrical resistivity,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Electrical_resistivity,Q108193,10222515.0,Electrical resistivity
+274043,Period (geology),['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Period_(geology),Q392928,10493149.0,Geological period
+274685,Emulsifier,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Emulsifier,Q907356,10759291.0,Emulsifier
+280545,Charge conjugation,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Charge_conjugation,Q513656,10940123.0,C-symmetry
+283026,Mileage,['science'],['Category:Measurement'],1,False,science,english_metadata,disambiguation,https://simple.wikipedia.org/wiki/Mileage,Q6851132,5957552.0,Mileage
+292921,4319 Jackierobinson,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/4319_Jackierobinson,Q153542,7226921.0,4319 Jackierobinson
+300382,Barycenter,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Barycenter,Q809690,10403667.0,Barycenter (astronomy)
+310845,Double helix,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Double_helix,Q15063088,11026599.0,Double helix
+313136,Respiratory care,['health'],['Category:Healthcare'],1,False,health,english_metadata,redirect,https://simple.wikipedia.org/wiki/Respiratory_care,Q19776279,9017253.0,Respiratory therapy
+318204,Gamophobia,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Gamophobia,Q2497100,9910489.0,Gamophobia
+342955,Tone deafness,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Tone_deafness,Q2784967,10269376.0,Tone deafness
+372747,10239 Hermann,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/10239_Hermann,Q118374,7722858.0,10239 Hermann
+384393,Alexandrite,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Alexandrite,Q1765371,10773925.0,Alexandrite
+390283,Bed bug infestation,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Bed_bug_infestation,Q4497199,10796362.0,Bed bug infestation
+430188,Intermittent energy source,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Intermittent_energy_source,Q6047490,5708006.0,Intermittent energy source
+432084,Carat (purity),['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Carat_(purity),Q1072404,10993876.0,Carat (purity)
+444625,Blue shift,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Blue_shift,Q845345,10588130.0,Blueshift
+470236,M43,['science'],['Category:Science stubs'],1,False,science,english_metadata,disambiguation,https://simple.wikipedia.org/wiki/M43,Q351262,4941561.0,M43
+470237,M78,['science'],['Category:Science stubs'],1,False,science,english_metadata,disambiguation,https://simple.wikipedia.org/wiki/M78,Q564373,9565113.0,M78
+566991,Orbital revolution,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Orbital_revolution,Q1078480,9215200.0,Orbital revolution
+579167,Sexual health,['health'],['Category:Health'],0,False,health,english_metadata,redirect,https://simple.wikipedia.org/wiki/Sexual_health,Q3473038,11018673.0,Sexual health
+586123,Biocentrism,['science'],"['Category:Philosophy of science', 'Category:Science stubs']",1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Biocentrism,Q4914709,10912366.0,Biocentric universe
+657136,Statistical physics,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Statistical_physics,Q677916,9464670.0,Statistical physics
+666269,HR 4729,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/HR_4729,Q10847559,8058265.0,HR 4729
+681080,2236 Austrasia,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/2236_Austrasia,Q912841,6516783.0,2236 Austrasia
+761962,Urchin barren,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Urchin_barren,Q7900300,10938690.0,Urchin barren
+771577,Oxygen-16,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Oxygen-16,Q2309203,10800350.0,Oxygen-16
+771584,Oxygen-17,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Oxygen-17,Q3359113,10934587.0,Oxygen-17
+771585,Oxygen-18,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Oxygen-18,Q662269,10800352.0,Oxygen-18
+784455,NGC 5,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/NGC_5,Q31248,10364134.0,NGC 5
+810791,Isolation for the purpose of abuse,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Isolation_for_the_purpose_of_abuse,Q28135040,10522614.0,Isolation to facilitate abuse
+828337,Thangjam Asteroid,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Thangjam_Asteroid,Q1480184,11008846.0,11806 Thangjam
+880905,Demographic momentum,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Demographic_momentum,Q5255969,10565723.0,Demographic momentum
+882338,Antiverse,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Antiverse,Q4067028,10938087.0,Antiverse
+892995,Decisecond,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Decisecond,Q3251645,10762732.0,Decisecond
+932860,Colonization of Venus,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Colonization_of_Venus,Q5983202,9953679.0,Colonization of Venus
+934526,HD 85512 b,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/HD_85512_b,Q428456,8265364.0,HD 85512 b
+936352,Paperclip maximizer,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Paperclip_maximizer,Q22907602,8279872.0,Paperclip maximizer
+936372,Horology,['science'],"['Category:Measurement', 'Category:Science stubs']",1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Horology,Q41767,10599721.0,Horology
+952050,Articulator,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Articulator,Q712819,8398690.0,Speech organ
+977219,RSGC1-F02,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/RSGC1-F02,Q96400915,10979082.0,RSGC1-F02
+1001916,Face-to-face interaction,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Face-to-face_interaction,Q17154285,11044718.0,Face-to-face interaction
+1011656,GSC 02620-00648,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/GSC_02620-00648,Q1486878,9191176.0,GSC 02620-00648
+1044798,Zeptosecond,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Zeptosecond,Q1872619,11040857.0,Zeptosecond
+1185867,Biodegradable plastic,['science'],['Category:Science stubs'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Biodegradable_plastic,Q864487,10589380.0,Biodegradable plastic
+1190695,Vedic Astrology,['science'],['Category:Pseudoscience'],1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/Vedic_Astrology,Q134717505,10932796.0,Vedic astrology
+1198032,I10-index,['science'],"['Category:Measurement', 'Category:Research']",1,False,science,english_metadata,redirect,https://simple.wikipedia.org/wiki/I10-index,Q5968163,10858974.0,I10-index

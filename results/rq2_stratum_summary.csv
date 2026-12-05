@@ -1,0 +1,9 @@
+stratum,metric,n_pairs,mean_english,mean_simple,median_difference,valid_ratios,median_ratio,simple_fewer_pct
+health,Word count,25,3245.16,445.68,1964.0,25,0.1317418213969938,88.0
+health,Paragraph count,25,43.48,8.52,25.0,25,0.2,84.0
+health,Total section count,25,18.32,3.28,11.0,25,0.16666666666666666,88.0
+health,Top-level section count,25,5.68,2.12,2.0,25,0.3333333333333333,84.0
+science,Word count,25,3070.68,375.44,1838.0,25,0.0950305143853531,96.0
+science,Paragraph count,25,42.92,6.24,25.0,25,0.13846153846153847,96.0
+science,Total section count,25,14.6,1.32,10.0,23,0.0,92.0
+science,Top-level section count,25,5.24,0.6,5.0,23,0.0,84.0

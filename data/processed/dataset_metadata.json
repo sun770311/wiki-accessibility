@@ -1,0 +1,91 @@
+{
+  "study_title": "Evaluating the Accessibility of Simplified Wikipedia Articles",
+  "created_at": "2026-12-04T20:41:40.787961+00:00",
+  "random_seed": 42,
+  "target_sample_size": 50,
+  "actual_sample_size": 50,
+  "individual_article_count": 100,
+  "articles_per_category": 25,
+  "minimum_word_count": 100,
+  "root_categories": {
+    "science": "Category:Science",
+    "health": "Category:Health"
+  },
+  "category_depth": 1,
+  "excluded_categories": {
+    "science": [
+      "Category:Science awards",
+      "Category:Science competitions",
+      "Category:Science books",
+      "Category:Scientific journals",
+      "Category:Scientific organizations",
+      "Category:Scientists",
+      "Category:Science websites",
+      "Category:Science templates",
+      "Category:Science-related lists"
+    ],
+    "health": [
+      "Category:Health activists",
+      "Category:Health ministers",
+      "Category:Health by country",
+      "Category:Health in Oceania"
+    ]
+  },
+  "excluded_section_headings": [
+    "bibliography",
+    "citations",
+    "external links",
+    "footnotes",
+    "further reading",
+    "notes",
+    "notes and references",
+    "other websites",
+    "references",
+    "references and notes",
+    "related articles",
+    "related pages",
+    "see also",
+    "sources"
+  ],
+  "removal_selectors": [
+    "table",
+    "figure",
+    "style",
+    "script",
+    "sup.reference",
+    ".mw-editsection",
+    ".reflist",
+    ".references",
+    ".navbox",
+    ".vertical-navbox",
+    ".infobox",
+    ".sidebar",
+    ".hatnote",
+    ".metadata",
+    ".ambox",
+    ".thumb",
+    ".gallery",
+    ".toc",
+    ".shortdescription",
+    ".noprint",
+    "ul",
+    "ol",
+    "dl"
+  ],
+  "verified_candidate_count": 2278,
+  "screened_candidate_count": 123,
+  "selected_stratum_counts": {
+    "health": 25,
+    "science": 25
+  },
+  "matching_method": "Interlanguage links with Wikidata ID verification",
+  "sampling_method": "Stratified randomized sequential eligibility screening",
+  "source_projects": {
+    "simple": "https://simple.wikipedia.org/",
+    "english": "https://en.wikipedia.org/"
+  },
+  "general_text_license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "terms_of_use": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+  "text_transformations": "Extraction of continuous prose; removal of non-prose elements, citation markers, and excluded sections; whitespace normalization."
+}
